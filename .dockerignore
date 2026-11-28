@@ -1,5 +1,5 @@
 *
 !Dockerfile
-!nginx.conf
+!server.py
 !public/
 !public/**

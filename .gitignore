@@ -6,3 +6,5 @@
 compose.override.yaml
 Mein_Ernaehrungsprofil_*.json
 .DS_Store
+__pycache__/
+*.sqlite3*

@@ -6,6 +6,10 @@ services:
     network_mode: bridge
     ports:
       - "${BIND_ADDRESS:-0.0.0.0}:${PORT:-8098}:8080"
+    environment:
+      ALLOW_REGISTRATION: "${ALLOW_REGISTRATION:-true}"
+    volumes:
+      - foodexam-data:/data
     read_only: true
     tmpfs:
       - /tmp:size=16m,mode=1777
@@ -18,3 +22,6 @@ services:
       options:
         max-size: "5m"
         max-file: "2"
+
+volumes:
+  foodexam-data:
